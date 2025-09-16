@@ -5,7 +5,3 @@ export async function GET() {
         message: "Hi"
     })
 }
-
-
-
-// Route js in Users
